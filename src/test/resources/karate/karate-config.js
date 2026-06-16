@@ -13,5 +13,11 @@ function fn() {
     headless: headless
   };
 
+  function fn() {
+    var config = {};
+    config.driverConfig = { type: 'chrome', video: true };
+    return config;
+  }
+
   return config;
 }
